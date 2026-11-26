@@ -14,7 +14,7 @@ Site with built-in chatbar to hold a conversation with pre-set easily modifiable
 - Easily changeable possible questions and answers
 
 ## How to run
-1. Clone the backend repository:
+1. Clone the repository:
    ```bash
    git clone (https://github.com/rmadilloman/statement-chatbot-test)
 
